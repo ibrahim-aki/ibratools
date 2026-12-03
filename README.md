@@ -20,9 +20,15 @@ IbraTools is a Windows Adobe Premiere Pro CEP panel based on [VibeTools by uncle
 
 The extension ID (`com.vibetools.panel`), installation directory, and existing `%APPDATA%\VibeTools` metadata directory retain their original names. This preserves existing folder links and asset records. Linked source media stays at its original path. Saved timeline selections create project fragments and previews; audio processing can create output beside source media.
 
-`vendor/ffmpeg/ffmpeg.exe` is included for audio pitch and reverse processing. It has its own GPLv3 license and corresponding-source information in [vendor/ffmpeg/LICENSE.txt](vendor/ffmpeg/LICENSE.txt). The native plugins are included prebuilt; building them requires the Adobe Premiere Pro C++ SDK, Visual Studio 2022, and the build scripts in `cpp/` and `importer/`.
+Before installing from this GitHub repository, download
+[`ffmpeg.exe` from the original VibeTools repository](https://github.com/uncleeai/VibeTools/blob/main/vendor/ffmpeg/ffmpeg.exe)
+and place it at `vendor/ffmpeg/ffmpeg.exe`. This 83 MB binary could not be
+uploaded through the connected GitHub tool. It is required for audio pitch
+and reverse processing. It has its own GPLv3 license and corresponding-source
+information in [vendor/ffmpeg/LICENSE.txt](vendor/ffmpeg/LICENSE.txt). The native
+plugins are included prebuilt; building them requires the Adobe Premiere Pro
+C++ SDK, Visual Studio 2022, and the build scripts in `cpp/` and `importer/`.
 
 ## License and provenance
 
 The original VibeTools source is MIT licensed, copyright 2026 UncleLuki. The original license text and notices are retained. See [CREDITS.md](CREDITS.md) for bundled component licenses. Adobe and Premiere Pro are trademarks of Adobe Inc.; this is an independent project.
-
